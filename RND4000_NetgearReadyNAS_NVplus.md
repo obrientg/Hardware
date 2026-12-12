@@ -1,16 +1,17 @@
 RND4000_NetgearReadyNAS_NVplus.md  
 
 # Netgear ReadyNAS NV+  notes & research 
-2007 era 4 drive Bay with 2 TB drives max (possible fix on this?? ) 
-Model	RND4000
-Processor: Infrant/NETGEAR IT3107 network-storage processor
-Memory: 256 MB 1x SODIMM 
-Drive bays: Four hot-swappable 3.5-inch SATA bays
-Network: One Gigabit Ethernet port
-USB: Three USB 2.0 ports
-RAID: X-RAID; RAID 0, 1, and 5
-Dimensions: About 7.9 × 5.2 × 8.7 in
-Weight: About 10 lb
+-	2007 era 4 drive Bay with 2 TB drives max (possible fix on this?? ) 
+-	Model	RND4000
+-	Processor: Infrant/NETGEAR IT3107 network-storage processor
+-	Memory: 256 MB 1x SODIMM 
+-	Drive bays: Four hot-swappable 3.5-inch SATA bays
+-	Network: One Gigabit Ethernet port
+-	USB: Three USB 2.0 ports
+-	RAID: X-RAID; RAID 0, 1, and 5
+-	Dimensions: About 7.9 × 5.2 × 8.7 in
+-	Weight: About 10 lb
+
 
 # Status of project/device: 
 Device is EoL (over 20 years old as this research), the version of Debian for SPARC processors is EOL. Unable to upgrade past OpenSSL 0.9.8o from 01 Jun 2010. This OpenSSL version only supports TLS 1.0, we would need OpenSSL 1.x or newer (which is not available). Unable to upgrade limits access by systems running recent versions of Windows OS, and I am not comfortable downgrading their configurations to allow access.  
