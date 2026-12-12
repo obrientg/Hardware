@@ -179,7 +179,7 @@ Linux NVplus 2.6.17.14ReadyNAS #1 Wed Jun 20 20:08:20 PDT 2012 padre unknown
 
 
 # Hardware specifications from lshw command
-
+```text
 nvplus
     description: Computer
   *-core
@@ -264,10 +264,10 @@ nvplus
        capacity: 1GB/s
        capabilities: ethernet physical wireless tp 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd autonegociation
        configuration: autonegociation=on broadcast=yes driver=Netgear Padre Gmac Driver driverversion=V2.0.0.0-k1 duplex=full firmware=4.00b2-p2-T1 ip=192.168.1.20 link=yes multicast=yes port=twisted pair speed=1GB/s
-
+```
 
 # NMAP scan results: 
-
+```text
 Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-11 18:43 -0800
 NSE: Loaded 306 scripts for scanning.
 NSE: Script Pre-scanning.
@@ -822,10 +822,11 @@ Read data files from: C:\Program Files (x86)\Nmap
 OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
 Nmap done: 1 IP address (1 host up) scanned in 1281.03 seconds
            Raw packets sent: 2721 (132.128KB) | Rcvd: 2893 (196.930KB)
-
+```
 
 
 # tree results
+```text
 .
 |-- NVPlus -> /c/NVPlus
 |-- Remote
@@ -19745,5 +19746,5 @@ Nmap done: 1 IP address (1 host up) scanned in 1281.03 seconds
         `-- nicknames
 
 2929 directories, 15987 files
-
+```
 
