@@ -266,6 +266,564 @@ nvplus
        configuration: autonegociation=on broadcast=yes driver=Netgear Padre Gmac Driver driverversion=V2.0.0.0-k1 duplex=full firmware=4.00b2-p2-T1 ip=192.168.1.20 link=yes multicast=yes port=twisted pair speed=1GB/s
 
 
+# NMAP scan results: 
+
+Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-11 18:43 -0800
+NSE: Loaded 306 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 18:43
+NSE: [mtrace] A source IP must be provided through fromip argument.
+NSE: [shodan-api] Error: Please specify your ShodanAPI key with the shodan-api.apikey argument
+No profinet devices in the subnet
+Completed NSE at 18:43, 10.36s elapsed
+Initiating NSE at 18:43
+Completed NSE at 18:43, 0.00s elapsed
+Initiating NSE at 18:43
+Completed NSE at 18:43, 0.00s elapsed
+Pre-scan script results:
+|_hostmap-robtex: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
+| broadcast-igmp-discovery: 
+|   192.168.1.190
+|     Interface: eth1
+|     Version: 2
+|     Group: 224.0.0.251
+|     Description: mDNS (rfc6762)
+|   192.168.1.205
+|     Interface: eth1
+|     Version: 2
+|     Group: 239.255.255.250
+|     Description: Organization-Local Scope (rfc2365)
+|_  Use the newtargets script-arg to add the results as targets
+| broadcast-ping: 
+|   IP: 192.168.1.148  MAC: d0:a6:37:e7:7b:42
+|   IP: 192.168.1.139  MAC: c4:b3:01:ca:79:e5
+|_  Use --script-args=newtargets to add the results as targets
+|_http-robtex-shared-ns: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
+| targets-sniffer: Sniffed 25 address(es). 
+| 108.139.10.44
+| 224.0.0.1
+| 224.0.0.13
+| 239.255.255.250
+| 192.168.1.1
+| 192.168.1.148
+| 192.168.1.139
+| 192.168.1.190
+| 224.0.0.251
+| 224.0.23.12
+| 104.21.31.146
+| 192.168.1.205
+| 162.159.135.234
+| 142.251.218.170
+| 47.246.136.160
+| 140.82.113.26
+| 162.159.130.67
+| 23.37.18.166
+| 44.215.74.30
+| 142.250.101.108
+| 108.138.246.85
+| 18.232.14.200
+| 54.80.25.191
+| 149.112.112.112
+|_142.251.219.10
+| targets-asn: 
+|_  targets-asn.asn is a mandatory parameter
+Initiating ARP Ping Scan at 18:43
+Scanning 192.168.1.20 [1 port]
+Completed ARP Ping Scan at 18:43, 0.05s elapsed (1 total hosts)
+Initiating Parallel DNS resolution of 1 host. at 18:43
+Completed Parallel DNS resolution of 1 host. at 18:43, 0.50s elapsed
+Initiating SYN Stealth Scan at 18:43
+Scanning 192.168.1.20 [1000 ports]
+Discovered open port 111/tcp on 192.168.1.20
+Discovered open port 22/tcp on 192.168.1.20
+Discovered open port 80/tcp on 192.168.1.20
+Discovered open port 443/tcp on 192.168.1.20
+Discovered open port 548/tcp on 192.168.1.20
+Discovered open port 2049/tcp on 192.168.1.20
+Discovered open port 631/tcp on 192.168.1.20
+Completed SYN Stealth Scan at 18:43, 0.07s elapsed (1000 total ports)
+Initiating UDP Scan at 18:43
+Scanning 192.168.1.20 [1000 ports]
+Increasing send delay for 192.168.1.20 from 0 to 50 due to max_successful_tryno increase to 5
+Increasing send delay for 192.168.1.20 from 50 to 100 due to max_successful_tryno increase to 6
+Warning: 192.168.1.20 giving up on port because retransmission cap hit (6).
+Increasing send delay for 192.168.1.20 from 100 to 200 due to 11 out of 11 dropped probes since last increase.
+Increasing send delay for 192.168.1.20 from 200 to 400 due to 11 out of 11 dropped probes since last increase.
+UDP Scan Timing: About 3.82% done; ETC: 18:57 (0:13:01 remaining)
+Increasing send delay for 192.168.1.20 from 400 to 800 due to 11 out of 25 dropped probes since last increase.
+Discovered open port 5353/udp on 192.168.1.20
+UDP Scan Timing: About 4.98% done; ETC: 19:00 (0:15:20 remaining)
+UDP Scan Timing: About 5.81% done; ETC: 19:03 (0:18:27 remaining)
+UDP Scan Timing: About 6.65% done; ETC: 19:07 (0:21:53 remaining)
+UDP Scan Timing: About 7.54% done; ETC: 19:11 (0:25:26 remaining)
+UDP Scan Timing: About 8.52% done; ETC: 19:15 (0:28:45 remaining)
+UDP Scan Timing: About 9.49% done; ETC: 19:19 (0:32:09 remaining)
+UDP Scan Timing: About 10.64% done; ETC: 19:22 (0:34:19 remaining)
+UDP Scan Timing: About 11.73% done; ETC: 19:25 (0:36:52 remaining)
+UDP Scan Timing: About 13.15% done; ETC: 19:30 (0:41:27 remaining)
+Discovered open port 137/udp on 192.168.1.20
+UDP Scan Timing: About 14.99% done; ETC: 19:34 (0:44:45 remaining)
+UDP Scan Timing: About 18.34% done; ETC: 19:32 (0:41:55 remaining)
+UDP Scan Timing: About 20.28% done; ETC: 19:30 (0:39:22 remaining)
+UDP Scan Timing: About 22.81% done; ETC: 19:29 (0:36:46 remaining)
+UDP Scan Timing: About 25.19% done; ETC: 19:26 (0:33:50 remaining)
+UDP Scan Timing: About 28.82% done; ETC: 19:23 (0:29:46 remaining)
+Discovered open port 2049/udp on 192.168.1.20
+UDP Scan Timing: About 31.38% done; ETC: 19:22 (0:27:47 remaining)
+UDP Scan Timing: About 34.31% done; ETC: 19:20 (0:25:15 remaining)
+UDP Scan Timing: About 37.30% done; ETC: 19:17 (0:22:39 remaining)
+UDP Scan Timing: About 40.55% done; ETC: 19:16 (0:20:46 remaining)
+UDP Scan Timing: About 44.13% done; ETC: 19:15 (0:18:52 remaining)
+UDP Scan Timing: About 48.24% done; ETC: 19:13 (0:16:39 remaining)
+UDP Scan Timing: About 52.74% done; ETC: 19:11 (0:14:21 remaining)
+Discovered open port 111/udp on 192.168.1.20
+UDP Scan Timing: About 58.10% done; ETC: 19:09 (0:11:58 remaining)
+UDP Scan Timing: About 63.71% done; ETC: 19:08 (0:09:44 remaining)
+UDP Scan Timing: About 70.51% done; ETC: 19:06 (0:07:23 remaining)
+UDP Scan Timing: About 77.92% done; ETC: 19:04 (0:05:04 remaining)
+UDP Scan Timing: About 86.48% done; ETC: 19:02 (0:02:53 remaining)
+Completed UDP Scan at 19:00, 980.04s elapsed (1000 total ports)
+Initiating Service scan at 19:00
+Scanning 22 services on 192.168.1.20
+Discovered open port 1024/udp on 192.168.1.20
+Discovered open|filtered port 1024/udp on 192.168.1.20 is actually open
+Discovered open port 1026/udp on 192.168.1.20
+Discovered open|filtered port 1026/udp on 192.168.1.20 is actually open
+Service scan Timing: About 56.00% done; ETC: 19:03 (0:01:16 remaining)
+Completed Service scan at 19:01, 102.53s elapsed (25 services on 1 host)
+Initiating OS detection (try #1) against 192.168.1.20
+Retrying OS detection (try #2) against 192.168.1.20
+Retrying OS detection (try #3) against 192.168.1.20
+Retrying OS detection (try #4) against 192.168.1.20
+Retrying OS detection (try #5) against 192.168.1.20
+NSE: Script scanning 192.168.1.20.
+Initiating NSE at 19:02
+Windows does not have adequate raw socket support.
+Windows does not have adequate raw socket support.
+NSE: [ip-forwarding] Required argument ip-forwarding.target not given
+Windows does not have adequate raw socket support.
+Windows does not have adequate raw socket support.
+Completed NSE at 19:04, 166.11s elapsed
+Initiating NSE at 19:04
+Completed NSE at 19:05, 4.98s elapsed
+Initiating NSE at 19:05
+Completed NSE at 19:05, 2.98s elapsed
+Nmap scan report for 192.168.1.20
+Host is up (0.0012s latency).
+Not shown: 993 closed tcp ports (reset), 982 closed udp ports (port-unreach)
+Bug in http-security-headers: no string output.
+Bug in http-security-headers: no string output.
+PORT      STATE         SERVICE         VERSION
+22/tcp    open          ssh             OpenSSH 4.3p2 Debian 5~bpo.1.netgear1 (protocol 2.0)
+|_banner: SSH-2.0-OpenSSH_4.3p2 Debian-5~bpo.1.netgear1
+| ssh-hostkey: 
+|   1024 60:86:da:8c:7f:a0:f9:c5:53:89:41:77:71:39:35:aa (DSA)
+|_  2048 79:4f:ee:d5:ab:12:02:fe:47:45:a0:4e:5d:ed:c6:22 (RSA)
+| ssh2-enum-algos: 
+|   kex_algorithms: (3)
+|       diffie-hellman-group-exchange-sha1
+|       diffie-hellman-group14-sha1
+|       diffie-hellman-group1-sha1
+|   server_host_key_algorithms: (2)
+|       ssh-rsa
+|       ssh-dss
+|   encryption_algorithms: (13)
+|       aes128-cbc
+|       3des-cbc
+|       blowfish-cbc
+|       cast128-cbc
+|       arcfour128
+|       arcfour256
+|       arcfour
+|       aes192-cbc
+|       aes256-cbc
+|       rijndael-cbc@lysator.liu.se
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|   mac_algorithms: (6)
+|       hmac-md5
+|       hmac-sha1
+|       hmac-ripemd160
+|       hmac-ripemd160@openssh.com
+|       hmac-sha1-96
+|       hmac-md5-96
+|   compression_algorithms: (2)
+|       none
+|_      zlib@openssh.com
+80/tcp    open          http            Apache httpd
+|_http-server-header: Apache
+|_http-xssed: No previously reported XSS vuln.
+|_http-date: Sat, 12 Dec 2026 03:02:21 GMT; 0s from local time.
+|_http-traceroute: ERROR: Script execution failed (use -d to debug)
+|_http-title: Did not follow redirect to https://192.168.1.20/
+| http-headers: 
+|   Date: Sat, 12 Dec 2026 03:02:21 GMT
+|   Server: Apache
+|   Location: https://192.168.1.20/
+|   Content-Length: 205
+|   Connection: close
+|   Content-Type: text/html; charset=iso-8859-1
+|   
+|_  (Request type: GET)
+|_http-comments-displayer: Couldn't find any comments.
+|_http-referer-checker: Couldn't find any cross-domain scripts.
+| http-useragent-tester: 
+|   Allowed User Agents: 
+|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
+|     libwww
+|   Forbidden/Redirected User Agents: 
+|     HTTP::Lite: 
+|       Different Host: https://192.168.1.20/
+|     MFC_Tear_Sample: 
+|       Different Host: https://192.168.1.20/
+|     WWW-Mechanize/1.34: 
+|       Different Host: https://192.168.1.20/
+|     Wget/1.13.4 (linux-gnu): 
+|       Different Host: https://192.168.1.20/
+|     libcurl-agent/1.0: 
+|       Different Host: https://192.168.1.20/
+|     lwp-trivial: 
+|       Different Host: https://192.168.1.20/
+|     http client: 
+|       Different Host: https://192.168.1.20/
+|     GT::WWW: 
+|       Different Host: https://192.168.1.20/
+|     PECL::HTTP: 
+|       Different Host: https://192.168.1.20/
+|     Zend_Http_Client: 
+|       Different Host: https://192.168.1.20/
+|     Snoopy: 
+|       Different Host: https://192.168.1.20/
+|     URI::Fetch: 
+|       Different Host: https://192.168.1.20/
+|     PHPCrawl: 
+|       Different Host: https://192.168.1.20/
+|     Python-urllib/2.5: 
+|       Different Host: https://192.168.1.20/
+|     PHP/: 
+|_      Different Host: https://192.168.1.20/
+|_http-mobileversion-checker: No mobile version detected.
+111/tcp   open          rpcbind         2 (RPC #100000)
+| nfs-showmount: 
+|   /c/backup *
+|_  /c/NVPlus *
+| nfs-ls: Volume /c/backup
+|   access: Read Lookup Modify Extend Delete NoExecute
+| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
+| drwxrwxrwx  1000  65534  16384  2026-12-10T03:11:07  .
+| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
+| drwxr-xr-x  0     0      16384  2026-12-11T03:18:42  .AppleDB
+| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  .AppleDesktop
+| drwxrwxrwx  1000  65534  16384  2024-12-01T06:12:43  .AppleDouble
+| -rw-r--r--  1000  65534  10244  2026-12-10T03:11:11  .DS_Store
+| -rw-r--r--  1000  65534  4096   2024-02-17T05:01:57  ._.DS_Store
+| -rw-r--r--  1000  65534  4096   2024-06-19T07:54:42  ._alpine-standard-3.20.0-x86.iso
+| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  Network Trash Folder
+| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  Temporary Items
+| 
+| 
+| Volume /c/NVPlus
+|   access: Read Lookup Modify Extend Delete NoExecute
+| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
+| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
+| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
+|_
+| nfs-statfs: 
+|   Filesystem  1K-blocks     Used      Available     Use%  Maxfilesize  Maxlink
+|   /c/backup   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
+|_  /c/NVPlus   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
+| rpcinfo: 
+|   program version    port/proto  service
+|   100000  2            111/tcp   rpcbind
+|   100000  2            111/udp   rpcbind
+|   100003  2,3,4       2049/tcp   nfs
+|   100003  2,3,4       2049/udp   nfs
+|   100005  1,2,3       1024/udp   mountd
+|   100005  1,2,3       3777/tcp   mountd
+|   100011  1,2          875/udp   rquotad
+|   100011  1,2          878/tcp   rquotad
+|   100021  1,3,4       1026/udp   nlockmgr
+|   100021  1,3,4       4078/tcp   nlockmgr
+|   100024  1          32765/tcp   status
+|_  100024  1          32765/udp   status
+443/tcp   open          ssl/http        Apache httpd
+| ssl-cert: Subject: commonName=192.168.1.20/countryName=US
+| Issuer: commonName=192.168.1.20/countryName=US
+| Public Key type: rsa
+| Public Key bits: 1024
+| Signature Algorithm: sha1WithRSAEncryption
+| Not valid before: 2026-12-11T03:18:33
+| Not valid after:  2038-01-18T03:18:33
+| MD5:     5a93 ebc0 91ad 03bd b850 3822 dc46 1c09
+| SHA-1:   d622 6b9b 1fa8 791d a90a ba45 4d95 1736 ec18 76b0
+|_SHA-256: bf26 2c30 1d7e 8384 65da 651f 2d1f 5674 6a2a 051f aeac bba9 b84c 17f4 54dd edb4
+|_ssl-date: 2026-12-12T03:04:57+00:00; -1s from scanner time.
+|_http-traceroute: ERROR: Script execution failed (use -d to debug)
+|_http-xssed: No previously reported XSS vuln.
+| http-security-headers: 
+|   Strict_Transport_Security: 
+|_    HSTS not configured in HTTPS Server
+|_http-mobileversion-checker: No mobile version detected.
+| http-useragent-tester: 
+|   Allowed User Agents: 
+|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
+|     libwww
+|     lwp-trivial
+|     libcurl-agent/1.0
+|     PHP/
+|     Python-urllib/2.5
+|     GT::WWW
+|     Snoopy
+|     MFC_Tear_Sample
+|     HTTP::Lite
+|     PHPCrawl
+|     URI::Fetch
+|     Zend_Http_Client
+|     http client
+|     PECL::HTTP
+|     Wget/1.13.4 (linux-gnu)
+|_    WWW-Mechanize/1.34
+| http-comments-displayer: 
+| Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.1.20
+|     
+|     Path: http://192.168.1.20:443/
+|     Line number: 3
+|     Comment: 
+|         <!--
+|         Copyright 2007, NETGEAR
+|         All rights reserved.
+|_        -->
+|_http-referer-checker: Couldn't find any cross-domain scripts.
+548/tcp   open          afp             Netatalk 2-2-5 (name: NVplus; protocol 3.3)
+| afp-serverinfo: 
+|   Server Flags: 
+|     Flags hex: 0x8f7d
+|     Super Client: true
+|     UUIDs: true
+|     UTF8 Server Name: true
+|     Open Directory: true
+|     Reconnect: false
+|     Server Notifications: true
+|     TCP/IP: true
+|     Server Signature: true
+|     Server Messages: true
+|     Password Saving Prohibited: true
+|     Password Changing: false
+|     Copy File: true
+|   Server Name: NVplus
+|   Machine Type: Netatalk2-2-5
+|   AFP Versions: AFP2.2, AFPX03, AFP3.1, AFP3.2, AFP3.3
+|   UAMs: No User Authent, Cleartxt Passwrd, DHX2, DHCAST128
+|   Server Signature: 362a9fbdfb7185647a9d81f33205c27f
+|   Network Addresses: 
+|     192.168.1.20
+|_  UTF8 Server Name: NVplus
+631/tcp   open          ipp             CUPS 1.1
+|_http-server-header: CUPS/1.1
+| http-methods: 
+|   Supported Methods: GET HEAD OPTIONS POST PUT
+|_  Potentially risky methods: PUT
+|_http-date: Sat, 12 Dec 2026 03:02:15 GMT; -7s from local time.
+|_http-title: Site doesn't have a title (text/html; charset=iso-8859-1).
+| http-headers: 
+|   Date: Sat, 12 Dec 2026 03:02:53 GMT
+|   Server: CUPS/1.1
+|   Connection: Keep-Alive
+|   Keep-Alive: timeout=60
+|   Content-Language: C
+|   Content-Type: text/html; charset=iso-8859-1
+|   Last-Modified: Tue, 08 Aug 2006 19:38:26 GMT
+|   Content-Length: 56
+|   
+|_  (Request type: GET)
+|_http-referer-checker: Couldn't find any cross-domain scripts.
+|_http-mobileversion-checker: No mobile version detected.
+| http-useragent-tester: 
+|   Status for browser useragent: 200
+|   Allowed User Agents: 
+|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
+|     libwww
+|     lwp-trivial
+|     libcurl-agent/1.0
+|     PHP/
+|     Python-urllib/2.5
+|     GT::WWW
+|     Snoopy
+|     MFC_Tear_Sample
+|     HTTP::Lite
+|     PHPCrawl
+|     URI::Fetch
+|     Zend_Http_Client
+|     http client
+|     PECL::HTTP
+|     Wget/1.13.4 (linux-gnu)
+|_    WWW-Mechanize/1.34
+2049/tcp  open          nfs             2-4 (RPC #100003)
+111/udp   open          rpcbind         2 (RPC #100000)
+| nfs-showmount: 
+|   /c/backup *
+|_  /c/NVPlus *
+| nfs-ls: Volume /c/NVPlus
+|   access: Read Lookup Modify Extend Delete NoExecute
+| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
+| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
+| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
+|_
+| rpcinfo: 
+|   program version    port/proto  service
+|   100000  2            111/tcp   rpcbind
+|   100000  2            111/udp   rpcbind
+|   100003  2,3,4       2049/tcp   nfs
+|   100003  2,3,4       2049/udp   nfs
+|   100005  1,2,3       1024/udp   mountd
+|   100005  1,2,3       3777/tcp   mountd
+|   100011  1,2          875/udp   rquotad
+|   100011  1,2          878/tcp   rquotad
+|   100021  1,3,4       1026/udp   nlockmgr
+|   100021  1,3,4       4078/tcp   nlockmgr
+|   100024  1          32765/tcp   status
+|_  100024  1          32765/udp   status
+137/udp   open          netbios-ns      Samba nmbd netbios-ns (workgroup: IRISHMASMS)
+| nbns-interfaces: 
+|   hostname: NVPLUS
+|   interfaces: 
+|_    192.168.1.20
+138/udp   open|filtered netbios-dgm
+1024/udp  open          mountd          1-3 (RPC #100005)
+| nfs-showmount: 
+|   /c/backup *
+|_  /c/NVPlus *
+1026/udp  open          nlockmgr        1-4 (RPC #100021)
+1053/udp  open|filtered remote-as
+2049/udp  open          nfs             2-4 (RPC #100003)
+5353/udp  open          mdns            DNS-based service discovery
+| dns-service-discovery: 
+|   9/tcp readynas: 
+|     ipv4: 192.168.1.20
+|     name: ReadyNAS Discovery [NVplus]
+|     hostname: NVplus
+|     TXT: 
+|       vendor=NETGEAR
+|       model=ReadyNAS NV+
+|       serial=23J39C7V0001C
+|       channels=4
+|       raid=X-RAID
+|       edition=Standard
+|   9/tcp workstation: 
+|     ipv4: 192.168.1.20
+|     name: NVplus [00:26:f2:e7:3d:12]
+|     hostname: NVplus
+|   80/tcp http: 
+|     ipv4: 192.168.1.20
+|     name: FrontView on NVplus
+|     hostname: NVplus
+|     TXT: 
+|       path=/admin/
+|   445/tcp smb: 
+|     ipv4: 192.168.1.20
+|     name: NVplus (CIFS)
+|     hostname: NVplus
+|   548/tcp afpovertcp: 
+|     ipv4: 192.168.1.20
+|     name: NVplus (AFP)
+|_    hostname: NVplus
+11487/udp open|filtered unknown
+16816/udp open|filtered unknown
+17605/udp open|filtered unknown
+18835/udp open|filtered unknown
+19995/udp open|filtered unknown
+20518/udp open|filtered unknown
+31335/udp open|filtered Trinoo_Register
+34079/udp open|filtered unknown
+40441/udp open|filtered unknown
+60172/udp open|filtered unknown
+MAC Address: 00:26:F2:E7:3D:12 (Netgear)
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.993%E=4%D=12/11%OT=22%CT=1%CU=2%PV=Y%DS=1%DC=D%G=Y%M=0026F2%TM=
+OS:6B1CB9E1%P=i686-pc-windows-windows)SEQ(CI=Z)SEQ(SP=C9%GCD=1%ISR=D0%TI=Z%
+OS:CI=Z%II=I%TS=7)SEQ(SP=CA%GCD=3%ISR=CC%TI=Z%CI=Z%TS=9)OPS(O1=M1ED8ST11NW4
+OS:%O2=M1ED8ST11NW4%O3=M1ED8NNT11NW4%O4=M1ED8ST11NW4%O5=M1ED8ST11NW4%O6=M1E
+OS:D8ST11)OPS(O1=M1ED8ST11NW4%O2=M1ED8ST11NW4%O3=NNT11%O4=M1ED8ST11NW4%O5=M
+OS:1ED8ST11NW4%O6=M1ED8ST11)OPS(O1=NNT11%O2=NNT11%O3=NNT11%O4=NNT11%O5=NNT1
+OS:1%O6=NNT11)WIN(W1=3D98%W2=3D98%W3=3D98%W4=3D98%W5=3D98%W6=3D98)ECN(R=Y%D
+OS:F=Y%T=40%W=3DB0%O=%CC=N%Q=)ECN(R=Y%DF=Y%T=40%W=3DB0%O=M1ED8NNSNW4%CC=N%Q
+OS:=)T1(R=Y%DF=Y%T=40%S=O%A=O%F=A%RD=0%Q=)T1(R=Y%DF=Y%T=40%S=O%A=O%F=AS%RD=
+OS:0%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=Y%DF=Y%T=40%W=3D
+OS:98%S=O%A=O%F=A%O=NNT11%RD=0%Q=)T3(R=Y%DF=Y%T=40%W=3D98%S=O%A=O%F=AS%O=M1
+OS:ED8ST11NW4%RD=0%Q=)T3(R=Y%DF=Y%T=40%W=3D98%S=O%A=S+%F=AS%O=M1ED8ST11NW4%
+OS:RD=0%Q=)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=B1C2A1A3%Q=)T5(R=Y%DF=Y%T
+OS:=40%W=0%S=Z%A=S+%F=AR%O=%RD=B1C2A1A3%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R
+OS:%O=%RD=B1C2A1A3%Q=)T7(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=B1C2A1A3%Q=)
+OS:U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=N)I
+OS:E(R=Y%DFI=N%T=40%CD=S)
+
+Uptime guess: 0.017 days (since Fri Dec 11 18:41:09 2026)
+Network Distance: 1 hop
+TCP Sequence Prediction: Difficulty=202 (Good luck!)
+IP ID Sequence Generation: All zeros
+Service Info: Host: NVPLUS; OSs: Linux, Unix; CPE: cpe:/o:linux:linux_kernel
+
+Host script results:
+|_path-mtu: PMTU == 1500
+|_clock-skew: mean: -2s, deviation: 3s, median: -1s
+| qscan: 
+| PORT  FAMILY  MEAN (us)   STDDEV       LOSS (%)
+| 1     0       492800.00   1550289.42   0.0%
+| 22    0       231600.00   595640.31    0.0%
+| 80    0       341800.00   780996.49    0.0%
+| 111   0       1201900.00  3794768.46   0.0%
+| 111   0       318000.00   824971.78    0.0%
+| 443   0       1376500.00  4308018.06   0.0%
+| 548   0       3471900.00  10954527.49  0.0%
+| 631   0       4697300.00  14759507.24  0.0%
+|_2049  0       2805200.00  8774558.21   0.0%
+|_ipidseq: All zeros
+| nbstat: NetBIOS name: NVPLUS, NetBIOS user: <unknown>, NetBIOS MAC: <unknown> (unknown)
+| Names:
+|   NVPLUS<00>           Flags: <unique><active>
+|   NVPLUS<03>           Flags: <unique><active>
+|   NVPLUS<20>           Flags: <unique><active>
+|   \x01\x02__MSBROWSE__\x02<01>  Flags: <group><active>
+|   IRISHMASMS<1d>       Flags: <unique><active>
+|   IRISHMASMS<1e>       Flags: <group><active>
+|_  IRISHMASMS<00>       Flags: <group><active>
+| nfs-statfs: 
+|   Filesystem  1K-blocks     Used      Available     Use%  Maxfilesize  Maxlink
+|   /c/backup   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
+|_  /c/NVPlus   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
+| traceroute-geolocation: 
+|   HOP  RTT   ADDRESS       GEOLOCATION
+|_  1    1.15  192.168.1.20  - ,- 
+| firewalk: 
+| HOP  HOST           PROTOCOL  BLOCKED PORTS
+|_0    192.168.1.191  udp       138,1053,11487,16816,17605,18835,19995,20518,31335,34079
+| nfs-ls: Volume /c/NVPlus
+|   access: Read Lookup Modify Extend Delete NoExecute
+| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
+| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
+| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
+|_
+|_fcrdns: FAIL (No PTR record)
+
+TRACEROUTE
+HOP RTT     ADDRESS
+1   1.15 ms 192.168.1.20
+
+NSE: Script Post-scanning.
+Initiating NSE at 19:05
+Completed NSE at 19:05, 0.00s elapsed
+Initiating NSE at 19:05
+Completed NSE at 19:05, 0.00s elapsed
+Initiating NSE at 19:05
+Completed NSE at 19:05, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 1281.03 seconds
+           Raw packets sent: 2721 (132.128KB) | Rcvd: 2893 (196.930KB)
+
+
 
 # tree results
 .
@@ -19189,559 +19747,3 @@ nvplus
 2929 directories, 15987 files
 
 
-# NMAP scan results: 
-
-Starting Nmap 7.993 ( https://nmap.org ) at 2026-12-11 18:43 -0800
-NSE: Loaded 306 scripts for scanning.
-NSE: Script Pre-scanning.
-Initiating NSE at 18:43
-NSE: [mtrace] A source IP must be provided through fromip argument.
-NSE: [shodan-api] Error: Please specify your ShodanAPI key with the shodan-api.apikey argument
-No profinet devices in the subnet
-Completed NSE at 18:43, 10.36s elapsed
-Initiating NSE at 18:43
-Completed NSE at 18:43, 0.00s elapsed
-Initiating NSE at 18:43
-Completed NSE at 18:43, 0.00s elapsed
-Pre-scan script results:
-|_hostmap-robtex: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
-| broadcast-igmp-discovery: 
-|   192.168.1.190
-|     Interface: eth1
-|     Version: 2
-|     Group: 224.0.0.251
-|     Description: mDNS (rfc6762)
-|   192.168.1.205
-|     Interface: eth1
-|     Version: 2
-|     Group: 239.255.255.250
-|     Description: Organization-Local Scope (rfc2365)
-|_  Use the newtargets script-arg to add the results as targets
-| broadcast-ping: 
-|   IP: 192.168.1.148  MAC: d0:a6:37:e7:7b:42
-|   IP: 192.168.1.139  MAC: c4:b3:01:ca:79:e5
-|_  Use --script-args=newtargets to add the results as targets
-|_http-robtex-shared-ns: *TEMPORARILY DISABLED* due to changes in Robtex's API. See https://www.robtex.com/api/
-| targets-sniffer: Sniffed 25 address(es). 
-| 108.139.10.44
-| 224.0.0.1
-| 224.0.0.13
-| 239.255.255.250
-| 192.168.1.1
-| 192.168.1.148
-| 192.168.1.139
-| 192.168.1.190
-| 224.0.0.251
-| 224.0.23.12
-| 104.21.31.146
-| 192.168.1.205
-| 162.159.135.234
-| 142.251.218.170
-| 47.246.136.160
-| 140.82.113.26
-| 162.159.130.67
-| 23.37.18.166
-| 44.215.74.30
-| 142.250.101.108
-| 108.138.246.85
-| 18.232.14.200
-| 54.80.25.191
-| 149.112.112.112
-|_142.251.219.10
-| targets-asn: 
-|_  targets-asn.asn is a mandatory parameter
-Initiating ARP Ping Scan at 18:43
-Scanning 192.168.1.20 [1 port]
-Completed ARP Ping Scan at 18:43, 0.05s elapsed (1 total hosts)
-Initiating Parallel DNS resolution of 1 host. at 18:43
-Completed Parallel DNS resolution of 1 host. at 18:43, 0.50s elapsed
-Initiating SYN Stealth Scan at 18:43
-Scanning 192.168.1.20 [1000 ports]
-Discovered open port 111/tcp on 192.168.1.20
-Discovered open port 22/tcp on 192.168.1.20
-Discovered open port 80/tcp on 192.168.1.20
-Discovered open port 443/tcp on 192.168.1.20
-Discovered open port 548/tcp on 192.168.1.20
-Discovered open port 2049/tcp on 192.168.1.20
-Discovered open port 631/tcp on 192.168.1.20
-Completed SYN Stealth Scan at 18:43, 0.07s elapsed (1000 total ports)
-Initiating UDP Scan at 18:43
-Scanning 192.168.1.20 [1000 ports]
-Increasing send delay for 192.168.1.20 from 0 to 50 due to max_successful_tryno increase to 5
-Increasing send delay for 192.168.1.20 from 50 to 100 due to max_successful_tryno increase to 6
-Warning: 192.168.1.20 giving up on port because retransmission cap hit (6).
-Increasing send delay for 192.168.1.20 from 100 to 200 due to 11 out of 11 dropped probes since last increase.
-Increasing send delay for 192.168.1.20 from 200 to 400 due to 11 out of 11 dropped probes since last increase.
-UDP Scan Timing: About 3.82% done; ETC: 18:57 (0:13:01 remaining)
-Increasing send delay for 192.168.1.20 from 400 to 800 due to 11 out of 25 dropped probes since last increase.
-Discovered open port 5353/udp on 192.168.1.20
-UDP Scan Timing: About 4.98% done; ETC: 19:00 (0:15:20 remaining)
-UDP Scan Timing: About 5.81% done; ETC: 19:03 (0:18:27 remaining)
-UDP Scan Timing: About 6.65% done; ETC: 19:07 (0:21:53 remaining)
-UDP Scan Timing: About 7.54% done; ETC: 19:11 (0:25:26 remaining)
-UDP Scan Timing: About 8.52% done; ETC: 19:15 (0:28:45 remaining)
-UDP Scan Timing: About 9.49% done; ETC: 19:19 (0:32:09 remaining)
-UDP Scan Timing: About 10.64% done; ETC: 19:22 (0:34:19 remaining)
-UDP Scan Timing: About 11.73% done; ETC: 19:25 (0:36:52 remaining)
-UDP Scan Timing: About 13.15% done; ETC: 19:30 (0:41:27 remaining)
-Discovered open port 137/udp on 192.168.1.20
-UDP Scan Timing: About 14.99% done; ETC: 19:34 (0:44:45 remaining)
-UDP Scan Timing: About 18.34% done; ETC: 19:32 (0:41:55 remaining)
-UDP Scan Timing: About 20.28% done; ETC: 19:30 (0:39:22 remaining)
-UDP Scan Timing: About 22.81% done; ETC: 19:29 (0:36:46 remaining)
-UDP Scan Timing: About 25.19% done; ETC: 19:26 (0:33:50 remaining)
-UDP Scan Timing: About 28.82% done; ETC: 19:23 (0:29:46 remaining)
-Discovered open port 2049/udp on 192.168.1.20
-UDP Scan Timing: About 31.38% done; ETC: 19:22 (0:27:47 remaining)
-UDP Scan Timing: About 34.31% done; ETC: 19:20 (0:25:15 remaining)
-UDP Scan Timing: About 37.30% done; ETC: 19:17 (0:22:39 remaining)
-UDP Scan Timing: About 40.55% done; ETC: 19:16 (0:20:46 remaining)
-UDP Scan Timing: About 44.13% done; ETC: 19:15 (0:18:52 remaining)
-UDP Scan Timing: About 48.24% done; ETC: 19:13 (0:16:39 remaining)
-UDP Scan Timing: About 52.74% done; ETC: 19:11 (0:14:21 remaining)
-Discovered open port 111/udp on 192.168.1.20
-UDP Scan Timing: About 58.10% done; ETC: 19:09 (0:11:58 remaining)
-UDP Scan Timing: About 63.71% done; ETC: 19:08 (0:09:44 remaining)
-UDP Scan Timing: About 70.51% done; ETC: 19:06 (0:07:23 remaining)
-UDP Scan Timing: About 77.92% done; ETC: 19:04 (0:05:04 remaining)
-UDP Scan Timing: About 86.48% done; ETC: 19:02 (0:02:53 remaining)
-Completed UDP Scan at 19:00, 980.04s elapsed (1000 total ports)
-Initiating Service scan at 19:00
-Scanning 22 services on 192.168.1.20
-Discovered open port 1024/udp on 192.168.1.20
-Discovered open|filtered port 1024/udp on 192.168.1.20 is actually open
-Discovered open port 1026/udp on 192.168.1.20
-Discovered open|filtered port 1026/udp on 192.168.1.20 is actually open
-Service scan Timing: About 56.00% done; ETC: 19:03 (0:01:16 remaining)
-Completed Service scan at 19:01, 102.53s elapsed (25 services on 1 host)
-Initiating OS detection (try #1) against 192.168.1.20
-Retrying OS detection (try #2) against 192.168.1.20
-Retrying OS detection (try #3) against 192.168.1.20
-Retrying OS detection (try #4) against 192.168.1.20
-Retrying OS detection (try #5) against 192.168.1.20
-NSE: Script scanning 192.168.1.20.
-Initiating NSE at 19:02
-Windows does not have adequate raw socket support.
-Windows does not have adequate raw socket support.
-NSE: [ip-forwarding] Required argument ip-forwarding.target not given
-Windows does not have adequate raw socket support.
-Windows does not have adequate raw socket support.
-Completed NSE at 19:04, 166.11s elapsed
-Initiating NSE at 19:04
-Completed NSE at 19:05, 4.98s elapsed
-Initiating NSE at 19:05
-Completed NSE at 19:05, 2.98s elapsed
-Nmap scan report for 192.168.1.20
-Host is up (0.0012s latency).
-Not shown: 993 closed tcp ports (reset), 982 closed udp ports (port-unreach)
-Bug in http-security-headers: no string output.
-Bug in http-security-headers: no string output.
-PORT      STATE         SERVICE         VERSION
-22/tcp    open          ssh             OpenSSH 4.3p2 Debian 5~bpo.1.netgear1 (protocol 2.0)
-|_banner: SSH-2.0-OpenSSH_4.3p2 Debian-5~bpo.1.netgear1
-| ssh-hostkey: 
-|   1024 60:86:da:8c:7f:a0:f9:c5:53:89:41:77:71:39:35:aa (DSA)
-|_  2048 79:4f:ee:d5:ab:12:02:fe:47:45:a0:4e:5d:ed:c6:22 (RSA)
-| ssh2-enum-algos: 
-|   kex_algorithms: (3)
-|       diffie-hellman-group-exchange-sha1
-|       diffie-hellman-group14-sha1
-|       diffie-hellman-group1-sha1
-|   server_host_key_algorithms: (2)
-|       ssh-rsa
-|       ssh-dss
-|   encryption_algorithms: (13)
-|       aes128-cbc
-|       3des-cbc
-|       blowfish-cbc
-|       cast128-cbc
-|       arcfour128
-|       arcfour256
-|       arcfour
-|       aes192-cbc
-|       aes256-cbc
-|       rijndael-cbc@lysator.liu.se
-|       aes128-ctr
-|       aes192-ctr
-|       aes256-ctr
-|   mac_algorithms: (6)
-|       hmac-md5
-|       hmac-sha1
-|       hmac-ripemd160
-|       hmac-ripemd160@openssh.com
-|       hmac-sha1-96
-|       hmac-md5-96
-|   compression_algorithms: (2)
-|       none
-|_      zlib@openssh.com
-80/tcp    open          http            Apache httpd
-|_http-server-header: Apache
-|_http-xssed: No previously reported XSS vuln.
-|_http-date: Sat, 12 Dec 2026 03:02:21 GMT; 0s from local time.
-|_http-traceroute: ERROR: Script execution failed (use -d to debug)
-|_http-title: Did not follow redirect to https://192.168.1.20/
-| http-headers: 
-|   Date: Sat, 12 Dec 2026 03:02:21 GMT
-|   Server: Apache
-|   Location: https://192.168.1.20/
-|   Content-Length: 205
-|   Connection: close
-|   Content-Type: text/html; charset=iso-8859-1
-|   
-|_  (Request type: GET)
-|_http-comments-displayer: Couldn't find any comments.
-|_http-referer-checker: Couldn't find any cross-domain scripts.
-| http-useragent-tester: 
-|   Allowed User Agents: 
-|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
-|     libwww
-|   Forbidden/Redirected User Agents: 
-|     HTTP::Lite: 
-|       Different Host: https://192.168.1.20/
-|     MFC_Tear_Sample: 
-|       Different Host: https://192.168.1.20/
-|     WWW-Mechanize/1.34: 
-|       Different Host: https://192.168.1.20/
-|     Wget/1.13.4 (linux-gnu): 
-|       Different Host: https://192.168.1.20/
-|     libcurl-agent/1.0: 
-|       Different Host: https://192.168.1.20/
-|     lwp-trivial: 
-|       Different Host: https://192.168.1.20/
-|     http client: 
-|       Different Host: https://192.168.1.20/
-|     GT::WWW: 
-|       Different Host: https://192.168.1.20/
-|     PECL::HTTP: 
-|       Different Host: https://192.168.1.20/
-|     Zend_Http_Client: 
-|       Different Host: https://192.168.1.20/
-|     Snoopy: 
-|       Different Host: https://192.168.1.20/
-|     URI::Fetch: 
-|       Different Host: https://192.168.1.20/
-|     PHPCrawl: 
-|       Different Host: https://192.168.1.20/
-|     Python-urllib/2.5: 
-|       Different Host: https://192.168.1.20/
-|     PHP/: 
-|_      Different Host: https://192.168.1.20/
-|_http-mobileversion-checker: No mobile version detected.
-111/tcp   open          rpcbind         2 (RPC #100000)
-| nfs-showmount: 
-|   /c/backup *
-|_  /c/NVPlus *
-| nfs-ls: Volume /c/backup
-|   access: Read Lookup Modify Extend Delete NoExecute
-| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
-| drwxrwxrwx  1000  65534  16384  2026-12-10T03:11:07  .
-| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
-| drwxr-xr-x  0     0      16384  2026-12-11T03:18:42  .AppleDB
-| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  .AppleDesktop
-| drwxrwxrwx  1000  65534  16384  2024-12-01T06:12:43  .AppleDouble
-| -rw-r--r--  1000  65534  10244  2026-12-10T03:11:11  .DS_Store
-| -rw-r--r--  1000  65534  4096   2024-02-17T05:01:57  ._.DS_Store
-| -rw-r--r--  1000  65534  4096   2024-06-19T07:54:42  ._alpine-standard-3.20.0-x86.iso
-| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  Network Trash Folder
-| drwxrwxrwx  0     65534  16384  2024-04-16T20:55:27  Temporary Items
-| 
-| 
-| Volume /c/NVPlus
-|   access: Read Lookup Modify Extend Delete NoExecute
-| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
-| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
-| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
-|_
-| nfs-statfs: 
-|   Filesystem  1K-blocks     Used      Available     Use%  Maxfilesize  Maxlink
-|   /c/backup   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
-|_  /c/NVPlus   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
-| rpcinfo: 
-|   program version    port/proto  service
-|   100000  2            111/tcp   rpcbind
-|   100000  2            111/udp   rpcbind
-|   100003  2,3,4       2049/tcp   nfs
-|   100003  2,3,4       2049/udp   nfs
-|   100005  1,2,3       1024/udp   mountd
-|   100005  1,2,3       3777/tcp   mountd
-|   100011  1,2          875/udp   rquotad
-|   100011  1,2          878/tcp   rquotad
-|   100021  1,3,4       1026/udp   nlockmgr
-|   100021  1,3,4       4078/tcp   nlockmgr
-|   100024  1          32765/tcp   status
-|_  100024  1          32765/udp   status
-443/tcp   open          ssl/http        Apache httpd
-| ssl-cert: Subject: commonName=192.168.1.20/countryName=US
-| Issuer: commonName=192.168.1.20/countryName=US
-| Public Key type: rsa
-| Public Key bits: 1024
-| Signature Algorithm: sha1WithRSAEncryption
-| Not valid before: 2026-12-11T03:18:33
-| Not valid after:  2038-01-18T03:18:33
-| MD5:     5a93 ebc0 91ad 03bd b850 3822 dc46 1c09
-| SHA-1:   d622 6b9b 1fa8 791d a90a ba45 4d95 1736 ec18 76b0
-|_SHA-256: bf26 2c30 1d7e 8384 65da 651f 2d1f 5674 6a2a 051f aeac bba9 b84c 17f4 54dd edb4
-|_ssl-date: 2026-12-12T03:04:57+00:00; -1s from scanner time.
-|_http-traceroute: ERROR: Script execution failed (use -d to debug)
-|_http-xssed: No previously reported XSS vuln.
-| http-security-headers: 
-|   Strict_Transport_Security: 
-|_    HSTS not configured in HTTPS Server
-|_http-mobileversion-checker: No mobile version detected.
-| http-useragent-tester: 
-|   Allowed User Agents: 
-|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
-|     libwww
-|     lwp-trivial
-|     libcurl-agent/1.0
-|     PHP/
-|     Python-urllib/2.5
-|     GT::WWW
-|     Snoopy
-|     MFC_Tear_Sample
-|     HTTP::Lite
-|     PHPCrawl
-|     URI::Fetch
-|     Zend_Http_Client
-|     http client
-|     PECL::HTTP
-|     Wget/1.13.4 (linux-gnu)
-|_    WWW-Mechanize/1.34
-| http-comments-displayer: 
-| Spidering limited to: maxdepth=3; maxpagecount=20; withinhost=192.168.1.20
-|     
-|     Path: http://192.168.1.20:443/
-|     Line number: 3
-|     Comment: 
-|         <!--
-|         Copyright 2007, NETGEAR
-|         All rights reserved.
-|_        -->
-|_http-referer-checker: Couldn't find any cross-domain scripts.
-548/tcp   open          afp             Netatalk 2-2-5 (name: NVplus; protocol 3.3)
-| afp-serverinfo: 
-|   Server Flags: 
-|     Flags hex: 0x8f7d
-|     Super Client: true
-|     UUIDs: true
-|     UTF8 Server Name: true
-|     Open Directory: true
-|     Reconnect: false
-|     Server Notifications: true
-|     TCP/IP: true
-|     Server Signature: true
-|     Server Messages: true
-|     Password Saving Prohibited: true
-|     Password Changing: false
-|     Copy File: true
-|   Server Name: NVplus
-|   Machine Type: Netatalk2-2-5
-|   AFP Versions: AFP2.2, AFPX03, AFP3.1, AFP3.2, AFP3.3
-|   UAMs: No User Authent, Cleartxt Passwrd, DHX2, DHCAST128
-|   Server Signature: 362a9fbdfb7185647a9d81f33205c27f
-|   Network Addresses: 
-|     192.168.1.20
-|_  UTF8 Server Name: NVplus
-631/tcp   open          ipp             CUPS 1.1
-|_http-server-header: CUPS/1.1
-| http-methods: 
-|   Supported Methods: GET HEAD OPTIONS POST PUT
-|_  Potentially risky methods: PUT
-|_http-date: Sat, 12 Dec 2026 03:02:15 GMT; -7s from local time.
-|_http-title: Site doesn't have a title (text/html; charset=iso-8859-1).
-| http-headers: 
-|   Date: Sat, 12 Dec 2026 03:02:53 GMT
-|   Server: CUPS/1.1
-|   Connection: Keep-Alive
-|   Keep-Alive: timeout=60
-|   Content-Language: C
-|   Content-Type: text/html; charset=iso-8859-1
-|   Last-Modified: Tue, 08 Aug 2006 19:38:26 GMT
-|   Content-Length: 56
-|   
-|_  (Request type: GET)
-|_http-referer-checker: Couldn't find any cross-domain scripts.
-|_http-mobileversion-checker: No mobile version detected.
-| http-useragent-tester: 
-|   Status for browser useragent: 200
-|   Allowed User Agents: 
-|     Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)
-|     libwww
-|     lwp-trivial
-|     libcurl-agent/1.0
-|     PHP/
-|     Python-urllib/2.5
-|     GT::WWW
-|     Snoopy
-|     MFC_Tear_Sample
-|     HTTP::Lite
-|     PHPCrawl
-|     URI::Fetch
-|     Zend_Http_Client
-|     http client
-|     PECL::HTTP
-|     Wget/1.13.4 (linux-gnu)
-|_    WWW-Mechanize/1.34
-2049/tcp  open          nfs             2-4 (RPC #100003)
-111/udp   open          rpcbind         2 (RPC #100000)
-| nfs-showmount: 
-|   /c/backup *
-|_  /c/NVPlus *
-| nfs-ls: Volume /c/NVPlus
-|   access: Read Lookup Modify Extend Delete NoExecute
-| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
-| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
-| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
-|_
-| rpcinfo: 
-|   program version    port/proto  service
-|   100000  2            111/tcp   rpcbind
-|   100000  2            111/udp   rpcbind
-|   100003  2,3,4       2049/tcp   nfs
-|   100003  2,3,4       2049/udp   nfs
-|   100005  1,2,3       1024/udp   mountd
-|   100005  1,2,3       3777/tcp   mountd
-|   100011  1,2          875/udp   rquotad
-|   100011  1,2          878/tcp   rquotad
-|   100021  1,3,4       1026/udp   nlockmgr
-|   100021  1,3,4       4078/tcp   nlockmgr
-|   100024  1          32765/tcp   status
-|_  100024  1          32765/udp   status
-137/udp   open          netbios-ns      Samba nmbd netbios-ns (workgroup: IRISHMASMS)
-| nbns-interfaces: 
-|   hostname: NVPLUS
-|   interfaces: 
-|_    192.168.1.20
-138/udp   open|filtered netbios-dgm
-1024/udp  open          mountd          1-3 (RPC #100005)
-| nfs-showmount: 
-|   /c/backup *
-|_  /c/NVPlus *
-1026/udp  open          nlockmgr        1-4 (RPC #100021)
-1053/udp  open|filtered remote-as
-2049/udp  open          nfs             2-4 (RPC #100003)
-5353/udp  open          mdns            DNS-based service discovery
-| dns-service-discovery: 
-|   9/tcp readynas: 
-|     ipv4: 192.168.1.20
-|     name: ReadyNAS Discovery [NVplus]
-|     hostname: NVplus
-|     TXT: 
-|       vendor=NETGEAR
-|       model=ReadyNAS NV+
-|       serial=23J39C7V0001C
-|       channels=4
-|       raid=X-RAID
-|       edition=Standard
-|   9/tcp workstation: 
-|     ipv4: 192.168.1.20
-|     name: NVplus [00:26:f2:e7:3d:12]
-|     hostname: NVplus
-|   80/tcp http: 
-|     ipv4: 192.168.1.20
-|     name: FrontView on NVplus
-|     hostname: NVplus
-|     TXT: 
-|       path=/admin/
-|   445/tcp smb: 
-|     ipv4: 192.168.1.20
-|     name: NVplus (CIFS)
-|     hostname: NVplus
-|   548/tcp afpovertcp: 
-|     ipv4: 192.168.1.20
-|     name: NVplus (AFP)
-|_    hostname: NVplus
-11487/udp open|filtered unknown
-16816/udp open|filtered unknown
-17605/udp open|filtered unknown
-18835/udp open|filtered unknown
-19995/udp open|filtered unknown
-20518/udp open|filtered unknown
-31335/udp open|filtered Trinoo_Register
-34079/udp open|filtered unknown
-40441/udp open|filtered unknown
-60172/udp open|filtered unknown
-MAC Address: 00:26:F2:E7:3D:12 (Netgear)
-No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
-TCP/IP fingerprint:
-OS:SCAN(V=7.993%E=4%D=12/11%OT=22%CT=1%CU=2%PV=Y%DS=1%DC=D%G=Y%M=0026F2%TM=
-OS:6B1CB9E1%P=i686-pc-windows-windows)SEQ(CI=Z)SEQ(SP=C9%GCD=1%ISR=D0%TI=Z%
-OS:CI=Z%II=I%TS=7)SEQ(SP=CA%GCD=3%ISR=CC%TI=Z%CI=Z%TS=9)OPS(O1=M1ED8ST11NW4
-OS:%O2=M1ED8ST11NW4%O3=M1ED8NNT11NW4%O4=M1ED8ST11NW4%O5=M1ED8ST11NW4%O6=M1E
-OS:D8ST11)OPS(O1=M1ED8ST11NW4%O2=M1ED8ST11NW4%O3=NNT11%O4=M1ED8ST11NW4%O5=M
-OS:1ED8ST11NW4%O6=M1ED8ST11)OPS(O1=NNT11%O2=NNT11%O3=NNT11%O4=NNT11%O5=NNT1
-OS:1%O6=NNT11)WIN(W1=3D98%W2=3D98%W3=3D98%W4=3D98%W5=3D98%W6=3D98)ECN(R=Y%D
-OS:F=Y%T=40%W=3DB0%O=%CC=N%Q=)ECN(R=Y%DF=Y%T=40%W=3DB0%O=M1ED8NNSNW4%CC=N%Q
-OS:=)T1(R=Y%DF=Y%T=40%S=O%A=O%F=A%RD=0%Q=)T1(R=Y%DF=Y%T=40%S=O%A=O%F=AS%RD=
-OS:0%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=Y%DF=Y%T=40%W=3D
-OS:98%S=O%A=O%F=A%O=NNT11%RD=0%Q=)T3(R=Y%DF=Y%T=40%W=3D98%S=O%A=O%F=AS%O=M1
-OS:ED8ST11NW4%RD=0%Q=)T3(R=Y%DF=Y%T=40%W=3D98%S=O%A=S+%F=AS%O=M1ED8ST11NW4%
-OS:RD=0%Q=)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=B1C2A1A3%Q=)T5(R=Y%DF=Y%T
-OS:=40%W=0%S=Z%A=S+%F=AR%O=%RD=B1C2A1A3%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R
-OS:%O=%RD=B1C2A1A3%Q=)T7(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=B1C2A1A3%Q=)
-OS:U1(R=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=N)I
-OS:E(R=Y%DFI=N%T=40%CD=S)
-
-Uptime guess: 0.017 days (since Fri Dec 11 18:41:09 2026)
-Network Distance: 1 hop
-TCP Sequence Prediction: Difficulty=202 (Good luck!)
-IP ID Sequence Generation: All zeros
-Service Info: Host: NVPLUS; OSs: Linux, Unix; CPE: cpe:/o:linux:linux_kernel
-
-Host script results:
-|_path-mtu: PMTU == 1500
-|_clock-skew: mean: -2s, deviation: 3s, median: -1s
-| qscan: 
-| PORT  FAMILY  MEAN (us)   STDDEV       LOSS (%)
-| 1     0       492800.00   1550289.42   0.0%
-| 22    0       231600.00   595640.31    0.0%
-| 80    0       341800.00   780996.49    0.0%
-| 111   0       1201900.00  3794768.46   0.0%
-| 111   0       318000.00   824971.78    0.0%
-| 443   0       1376500.00  4308018.06   0.0%
-| 548   0       3471900.00  10954527.49  0.0%
-| 631   0       4697300.00  14759507.24  0.0%
-|_2049  0       2805200.00  8774558.21   0.0%
-|_ipidseq: All zeros
-| nbstat: NetBIOS name: NVPLUS, NetBIOS user: <unknown>, NetBIOS MAC: <unknown> (unknown)
-| Names:
-|   NVPLUS<00>           Flags: <unique><active>
-|   NVPLUS<03>           Flags: <unique><active>
-|   NVPLUS<20>           Flags: <unique><active>
-|   \x01\x02__MSBROWSE__\x02<01>  Flags: <group><active>
-|   IRISHMASMS<1d>       Flags: <unique><active>
-|   IRISHMASMS<1e>       Flags: <group><active>
-|_  IRISHMASMS<00>       Flags: <group><active>
-| nfs-statfs: 
-|   Filesystem  1K-blocks     Used      Available     Use%  Maxfilesize  Maxlink
-|   /c/backup   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
-|_  /c/NVPlus   2905943216.0  571216.0  2905372000.0  1%    2.0T         32000
-| traceroute-geolocation: 
-|   HOP  RTT   ADDRESS       GEOLOCATION
-|_  1    1.15  192.168.1.20  - ,- 
-| firewalk: 
-| HOP  HOST           PROTOCOL  BLOCKED PORTS
-|_0    192.168.1.191  udp       138,1053,11487,16816,17605,18835,19995,20518,31335,34079
-| nfs-ls: Volume /c/NVPlus
-|   access: Read Lookup Modify Extend Delete NoExecute
-| PERMISSION  UID   GID    SIZE   TIME                 FILENAME
-| drwxrwxrwx  1005  65534  16384  2026-12-11T01:57:00  .
-| drwxrwxrwx  0     0      16384  2026-12-11T01:57:00  ..
-|_
-|_fcrdns: FAIL (No PTR record)
-
-TRACEROUTE
-HOP RTT     ADDRESS
-1   1.15 ms 192.168.1.20
-
-NSE: Script Post-scanning.
-Initiating NSE at 19:05
-Completed NSE at 19:05, 0.00s elapsed
-Initiating NSE at 19:05
-Completed NSE at 19:05, 0.00s elapsed
-Initiating NSE at 19:05
-Completed NSE at 19:05, 0.00s elapsed
-Read data files from: C:\Program Files (x86)\Nmap
-OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
-Nmap done: 1 IP address (1 host up) scanned in 1281.03 seconds
-           Raw packets sent: 2721 (132.128KB) | Rcvd: 2893 (196.930KB)
